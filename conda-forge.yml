@@ -1,10 +1,6 @@
 github:
   user_or_org: wasontech
 
-channels:
-  targets:
-    - [wasontech, main]
-
 provider:
   linux: github_actions
   osx: None
