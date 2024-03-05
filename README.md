@@ -7,6 +7,8 @@ Home: https://github.com/johnwason/drekar-launch
 
 Package license: Apache-2.0
 
+Summary: A simple launcher for Robotics applications
+
 Current build status
 ====================
 
